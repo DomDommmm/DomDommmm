@@ -20,7 +20,6 @@ I also work with PyTorch, from training recommendation models on GPUs to fine-tu
 | :--- | :--- |
 | **Smart Tourism** · [Backend](https://github.com/DomDommmm/smart-tourism-backend-public) / [Frontend](https://github.com/DomDommmm/smart-tourism-frontend-public) | Turns natural-language requests into search criteria and ranks places using distance, weather, and user preferences. The public demo includes 10 synthetic places. |
 | **SmartDining** · Team project, private | Restaurant order and billing workflows with Node.js and PostgreSQL. My focus is on transactions, concurrency, and integration testing. |
-| **[LMS Online Coding Platform](https://github.com/DomDommmm/LMS-coding-platform)** | Connects a React coding interface to FastAPI services. Docker Compose runs the stack locally. |
 | **[Movie Recommendation System](https://github.com/DomDommmm/MoviesRecommendationSystem)** | Uses GPU-accelerated matrix factorization in PyTorch to model movie preferences on MovieLens 32M. |
 
 ## Tech stack
